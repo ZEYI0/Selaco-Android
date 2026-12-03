@@ -105,7 +105,7 @@ The wheel is driven by the game's own weapon selection. Hold the wheel, slide to
 
 ### 05 · Icon system
 
-Six presets are built in: font, early ember, early outline, pixel white, SELACO original, minimal white, amber gold and mint hologram. You can apply a whole pack, or import one image for one key. The icon manager shows a live preview and can clear per-key overrides without touching the rest of the layout.
+Eight presets are built in: font, early ember, early outline, pixel white, SELACO original, minimal white, amber gold and mint hologram. You can apply a whole pack, or import one image for one key. The icon manager shows a live preview and can clear per-key overrides without touching the rest of the layout.
 
 ### 06 · Button editor and toolbar
 
