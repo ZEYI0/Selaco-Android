@@ -1,7 +1,7 @@
 {
-  "versionCode": 3470,
-  "versionName": "0.3.45",
-  "apkUrl": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.45/Selaco-Android-0.3.45.apk",
-  "sha256": "6b4d9178e02d3dd3592b68555e556728a7f0a729e58cae5b53f36c9c76ff6699",
-  "notes": "SELACO Android 0.3.45\n\n• New in-app Update Centre with a 24-hour auto check, manual check and SHA-256 verification.\n• Downloads the public APK from this GitHub release.\n• Upstream 0.3.1 startup fix for Android 17 / SELinux.\n• English default, Chinese language switch included.\n• HUD panel shows the live build version."
+  "versionCode": 3471,
+  "versionName": "0.3.46",
+  "apkUrl": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.46/Selaco-Android-0.3.46.apk",
+  "sha256": "0cd192f6b8a55f6fb3d9c1b516461b5a040e2bf7a72163c1928f71eeacf24744",
+  "notes": "SELACO Android 0.3.46\n\n• In-game interface pass: compact sci-fi panels replace Android AlertDialog, ProgressDialog and Toast.\n• Smaller author-link confirmation; cyan glass, hairlines and telemetry-style status strip.\n• Update Centre behaviour unchanged: 24-hour auto check, manual check, SHA-256 verification.\n• Public build remains English by default with a built-in Chinese switch."
 }

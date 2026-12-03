@@ -1,7 +1,7 @@
 {
-  "versionCode": 3469,
-  "versionName": "0.3.45",
-  "apkUrl": "https://aka.doubaocdn.com/s/gUqzMqwQry",
-  "sha256": "d958c4f30a4357e4e17897720e9fede36aeea1344bac5093e22bc7e885a89b14",
-  "notes": "SELACO 安卓个人中文版 0.3.45\n\n• 新增应用内更新中心：手动检查 + 每 24 小时自动检查。\n• 个人版从作者镜像下载，下载后校验 SHA-256 再交给系统安装器。\n• 合入上游 0.3.1 的 Android 17 / SELinux 启动修复。\n• HUD 面板显示动态版本号。\n• 保留纯中文界面与作者入口。"
+  "versionCode": 3470,
+  "versionName": "0.3.46",
+  "apkUrl": "https://aka.doubaocdn.com/s/HWVLiLCpRb",
+  "sha256": "f4599c482d4814b183033cd5cf59c90879afbc93f67b4a059fe35391c1e9eabd",
+  "notes": "SELACO 安卓个人中文版 0.3.46\n\n• 游戏内系统界面重做：作者确认、更新提示、安装权限、下载进度和失败提示改为紧凑的青蓝玻璃画布面板。\n• 作者确认框缩小到 330dp，只保留“打开/取消”。\n• 去掉灰色系统 Toast，状态提示改成顶部遥测条；下载使用细青蓝进度条。\n• 更新中心逻辑不变：手动检查 + 每 24 小时自动检查，下载后校验 SHA-256。\n• 保留纯中文界面与作者入口。"
 }
