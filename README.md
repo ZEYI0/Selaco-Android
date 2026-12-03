@@ -38,13 +38,13 @@ The public build is **English by default**. Chinese is included as a built-in la
   <img src="docs/media/gameplay-045.jpg" alt="SELACO running on Android" width="100%">
 </p>
 
-## What's new in 0.3.45
+## What's new in 0.3.46
 
-- **Update Centre inside the app.** Manual check in `HUD CONTROLS`, plus a once-per-24-hours background check. The public build reads `update/public.json` and downloads from the latest GitHub Release; the personal Chinese build reads its own manifest and mirror.
-- **Upstream 0.3.1 merged.** The `.globals` migration no longer aborts startup when Android 17 / SELinux denies directory enumeration. This is the upstream `5a1cf81` / `e6ad1ad` fix.
-- **Bilingual README.** Full English documentation first, then a complete Chinese section, with feature cards and more real screenshots.
-- **Visible build identity.** The HUD panel now shows the real `BuildConfig.VERSION_NAME` instead of a hard-coded version.
-- **Release integrity.** Every APK published here has a SHA-256 in `SHA256SUMS.txt`; the updater verifies the hash before opening the installer.
+- **Interface pass: no Android system sheets in game.** Author confirmation, update prompt, install permission, transfer progress and errors are now compact canvas-drawn panels using the same graphite/cyan language as the HUD and tactical map.
+- **The white `AlertDialog` and grey `Toast` are gone.** Status messages are a small telemetry strip; update progress uses a thin cyan bar with a live percentage.
+- **Smaller, calmer author confirmation.** The personal build's external-link sheet is 330 dp wide and carries only the two actions that matter: open, or cancel.
+- **Update Centre unchanged underneath.** Manual check in `HUD CONTROLS`, plus a once-per-24-hours background check; public reads `update/public.json` → GitHub Release, personal reads its own manifest → author mirror, then SHA-256 before install.
+- **Release integrity.** Every public APK has a SHA-256 in `SHA256SUMS.txt`; the updater verifies the hash before opening the installer.
 
 ## Download
 
@@ -57,8 +57,8 @@ The public APK is attached to [Releases](../../releases/latest). The personal bu
 
 Release assets:
 
-- `Selaco-Android-0.3.45.apk` — public build
-- `Selaco-Android-0.3.45-source.zip` — complete source snapshot
+- `Selaco-Android-0.3.46.apk` — public build
+- `Selaco-Android-0.3.46-source.zip` — complete source snapshot
 - `SHA256SUMS.txt` — checksums for both
 
 ## Screenshots
@@ -171,7 +171,7 @@ Upstream changes are not blindly copied: the touch layer, JNI transport and HUD 
 
 ## Install
 
-1. Download `Selaco-Android-0.3.45.apk` from [Releases](../../releases/latest).
+1. Download `Selaco-Android-0.3.46.apk` from [Releases](../../releases/latest).
 2. Copy your own `Selaco.ipk3` to `Internal storage/Selaco/` (the folder must be named exactly `Selaco`).
 3. Install the APK and open it.
 4. Grant **All files access** when prompted. This is how the engine finds `Selaco.ipk3` on Android 12+.
@@ -194,7 +194,7 @@ Every button is editable: **HUD CONTROLS → Edit button layout**. Drag to move,
 
 ## Build from source
 
-The complete source snapshot is attached to every release as `Selaco-Android-0.3.45-source.zip`. It includes the engine source, Android Java layer, SDL Java glue, Gradle project and the custom UI assets that are normally git-ignored.
+The complete source snapshot is attached to every release as `Selaco-Android-0.3.46-source.zip`. It includes the engine source, Android Java layer, SDL Java glue, Gradle project and the custom UI assets that are normally git-ignored.
 
 Requirements:
 
@@ -239,7 +239,7 @@ update/                   public and personal update manifests
 docs/                     screenshots, licences and notes
 ```
 
-## Release 0.3.45
+## Release 0.3.46
 
 - In-app **Update Centre** with automatic 24-hour checks, manual check, download progress, SHA-256 verification and system installer handoff.
 - Separate update channels: GitHub Release for the public build, author mirror for the personal Chinese build.
@@ -284,13 +284,13 @@ SELACO is a commercial game. This project is not affiliated with or endorsed by 
 
 > **你必须自己拥有 SELACO。** 仓库和 APK 都不包含游戏数据、地图、音效、贴图或 `Selaco.ipk3`。
 
-## 0.3.45 更新了什么
+## 0.3.46 更新了什么
 
-- **应用内更新中心**：HUD 控制里手动检查；启动后每 24 小时静默检查一次。公开版读 `update/public.json`，从 GitHub Release 下载；个人中文版读自己的清单，从作者镜像下载。
-- **合入上游 0.3.1**：`.globals` 迁移改成不抛异常，Android 17 / SELinux 禁止列目录时不再中断启动。对应上游 `5a1cf81` / `e6ad1ad`。
-- **中英双语文档**：英文在前，中文在后，补了功能卡片和更多实机截图。
-- **版本号不再写死**：HUD 面板直接显示 `BuildConfig.VERSION_NAME`。
-- **发布完整性**：每个 APK 都有 SHA-256，更新器下载后先校验再打开安装器。
+- **游戏内系统界面重做**：作者确认、更新提示、安装权限、下载进度和失败提示，全部改成与 HUD/战术地图同一套石墨玻璃 + 青蓝细线的紧凑画布面板。
+- **彻底去掉游戏里的系统白框和灰色 Toast**：状态提示变成顶部小尺寸遥测条；下载进度是细青蓝进度条和实时百分比。
+- **作者确认框缩小**：个人版外部链接确认只有 330 dp 宽，只保留“打开/取消”，不再占据屏幕中央一大块。
+- **更新中心逻辑不变**：HUD 控制里手动检查；启动后每 24 小时静默检查一次。公开版读 `update/public.json`，从 GitHub Release 下载；个人中文版读自己的清单，从作者镜像下载，下载后校验 SHA-256。
+- **发布完整性**：每个公开 APK 都有 SHA-256，更新器下载后先校验再打开安装器。
 
 ## 下载
 
@@ -303,8 +303,8 @@ SELACO is a commercial game. This project is not affiliated with or endorsed by 
 
 发布资产：
 
-- `Selaco-Android-0.3.45.apk` — 公开版
-- `Selaco-Android-0.3.45-source.zip` — 完整源码
+- `Selaco-Android-0.3.46.apk` — 公开版
+- `Selaco-Android-0.3.46-source.zip` — 完整源码
 - `SHA256SUMS.txt` — 两个文件的校验值
 
 ## 截图
@@ -413,7 +413,7 @@ HUD 控制 → 检查更新
 
 ## 安装
 
-1. 从 [Releases](../../releases/latest) 下载 `Selaco-Android-0.3.45.apk`。
+1. 从 [Releases](../../releases/latest) 下载 `Selaco-Android-0.3.46.apk`。
 2. 把自己的 `Selaco.ipk3` 放到 `内部存储/Selaco/`，文件夹必须正好叫 `Selaco`。
 3. 安装 APK 并打开。
 4. 弹出时授予 **所有文件访问权限**，否则引擎在 Android 12 以上找不到 `Selaco.ipk3`。
@@ -436,7 +436,7 @@ HUD 控制 → 检查更新
 
 ## 从源码构建
 
-每个 Release 都附带 `Selaco-Android-0.3.45-source.zip`，包含引擎源码、Android Java 层、SDL Java 胶水、Gradle 工程和平时被 git 忽略的自定义 UI 资源。
+每个 Release 都附带 `Selaco-Android-0.3.46-source.zip`，包含引擎源码、Android Java 层、SDL Java 胶水、Gradle 工程和平时被 git 忽略的自定义 UI 资源。
 
 需要：
 
@@ -481,7 +481,7 @@ update/                   公开版和个人版更新清单
 docs/                     截图、许可证和说明
 ```
 
-## 0.3.45 发布内容
+## 0.3.46 发布内容
 
 - 应用内 **更新中心**：24 小时自动检查、手动检查、下载进度、SHA-256 校验、交给系统安装器。
 - 双更新通道：公开版走 GitHub Release，个人中文版走作者镜像。

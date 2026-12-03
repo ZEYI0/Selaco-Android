@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.3.46 — Interface Pass
+
+### Changed
+
+- Replaced every in-game system sheet with a compact canvas-drawn panel:
+  - author-link confirmation;
+  - update available / download progress / download error;
+  - install-unknown-apps permission prompt.
+- Replaced the grey Android `Toast` with a small top-centre telemetry strip using the HUD's graphite glass, cyan hairline and status pip.
+- Author confirmation is now 330 dp wide, centred and short; no full-width white dialog.
+- Update progress is a thin cyan bar with a live percentage; no `ProgressDialog`.
+- `CHANGELOG` screen now derives its current release from the live table instead of a stale hard-coded 0.3.44 label.
+
+### Build
+
+- `versionName 0.3.46`, personal `versionCode 3470`, public `versionCode 3471`.
+- Both flavours share the new UI; the public build still contains no external video-platform link or author alias.
+
+### Fixed
+
+- The in-game changelog's “CURRENT” strip was still showing 0.3.44 after the 0.3.45 release; it now follows the release table.
+
 ## 0.3.45 — Update Centre
 
 ### Added
