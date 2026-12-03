@@ -1,0 +1,7 @@
+{
+  "versionCode": 3470,
+  "versionName": "0.3.45",
+  "apkUrl": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.45/Selaco-Android-0.3.45.apk",
+  "sha256": "6b4d9178e02d3dd3592b68555e556728a7f0a729e58cae5b53f36c9c76ff6699",
+  "notes": "SELACO Android 0.3.45\n\n• New in-app Update Centre with a 24-hour auto check, manual check and SHA-256 verification.\n• Downloads the public APK from this GitHub release.\n• Upstream 0.3.1 startup fix for Android 17 / SELinux.\n• English default, Chinese language switch included.\n• HUD panel shows the live build version."
+}
