@@ -36,7 +36,7 @@ The public build is **English by default**. Chinese can be enabled from the in-g
 
 <p align="center">
   <img src="docs/media/weapon-wheel.jpg" alt="Weapon wheel on Android" width="49%">
-  <img src="docs/media/gameplay.jpg" alt="SELACO running on Android" width="49%">
+  <img src="docs/media/gameplay-2.jpg" alt="SELACO running on Android" width="49%">
 </p>
 
 ## Highlights
