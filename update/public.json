@@ -1,7 +1,7 @@
 {
-  "versionCode": 3473,
-  "versionName": "0.4.0",
-  "apkUrl": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.0/Selaco-Android-0.4.0.apk",
-  "sha256": "d5e318eb4ffcb3eacc3fd27d9546d10357215414883fe68063098cb06d7bf934",
-  "notes": "SELACO Android 0.4.0\n\n• Mod support: .pk3, .pk7 and .wad files in /sdcard/Selaco/Mods/ are detected on startup and loaded when mods are enabled.\n• First-run mod enable prompt and Options → Mod Options work as on desktop; Steam Workshop files work the same way.\n• Merged upstream 0.4.0 (a9998db / 07cc7cdd) and the 0.3.1 Android 17 startup fix.\n• Keeps the existing Android touch HUD, sensors and UI pass.\n• Public build remains English by default with a built-in Chinese switch."
+  "versionCode": 3475,
+  "versionName": "0.4.1",
+  "apkUrl": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.1/Selaco-Android-0.4.1.apk",
+  "sha256": "addd6b1746566843a11105b096f4faf27ea0eb0daf0bf6910e62404e8a65795f",
+  "notes": "SELACO Android 0.4.1\n\n• Fix: the author confirmation sheet no longer closes on the tap that opens it.\n• Personal build: update check reads a CDN mirror first, GitHub only as fallback.\n• Mod support from 0.4.0 is unchanged: .pk3 / .pk7 / .wad in /sdcard/Selaco/Mods/.\n• Public build remains English by default with a built-in Chinese switch."
 }

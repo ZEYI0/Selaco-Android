@@ -1,7 +1,7 @@
 {
-  "versionCode": 3472,
-  "versionName": "0.4.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/eLEgYVuCvU",
-  "sha256": "3535a3606d5ee6cff2f1309fddafabfbc74b3e6a50ff84bdd8c3812c0d04db8f",
-  "notes": "SELACO 安卓个人中文版 0.4.0\n\n• 跟随上游 0.4.0，加入模组支持：把 .pk3 / .pk7 / .wad 放进 内部存储/Selaco/Mods/，启动时自动识别。\n• 首次检测到模组会询问是否启用，之后可在 Options → Mod Options 里开关。Steam 创意工坊模组同样可用。\n• 合入上游 0.4.0（a9998db / 07cc7cdd）和 0.3.1 的 Android 17 启动修复。\n• 保留现有的触控 HUD、陀螺仪和界面改版。\n• 纯中文界面，保留作者入口。"
+  "versionCode": 3474,
+  "versionName": "0.4.1",
+  "apkUrl": "https://aka.doubaocdn.com/s/5A0coUCK4x",
+  "sha256": "0d63cba36d316d12f0d0aa4e814d15d51131fb05e0fd69266e7254a74f81112e",
+  "notes": "SELACO 安卓个人中文版 0.4.1\n\n• 修复：点作者卡片打开确认框后，弹窗被同一次抬手关掉的问题。\n• 个人版检查更新先走 CDN 镜像清单，读不到才回退 GitHub；APK 始终从 CDN 直链下载。\n• 0.4.0 的模组支持不变：.pk3 / .pk7 / .wad 放进 内部存储/Selaco/Mods/。\n• 纯中文界面，保留作者入口。"
 }
