@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.4.1 — Confirmation Sheet Fix
+
+### Fixed
+
+- **Author confirmation closed on the tap that opened it.** The author row fired on `ACTION_DOWN`, so the sheet was already up when that same gesture's `ACTION_UP` arrived; the lift landed outside the card and dismissed it. The row now fires on `ACTION_UP`, and the sheet ignores the tail of the gesture that raised it (220 ms guard) for every entry point.
+- Same hand-off applied to the "check update" row in the same panel.
+
+### Changed
+
+- `versionName 0.4.1`; personal `versionCode 3474`, public `versionCode 3475`.
+- **Personal update channel no longer depends on GitHub for the manifest.** It reads a jsDelivr CDN mirror of `update/personal.json` first and falls back to `raw.githubusercontent.com` only if the mirror is unreachable. The APK link inside the manifest is a `aka.doubaocdn.com` CDN URL, so the download itself never goes through GitHub.
+- Public channel is unchanged: `update/public.json` plus the GitHub release asset.
+
 ## 0.4.0 — Mod Support
 
 ### Added

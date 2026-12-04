@@ -19,8 +19,10 @@
 
 > **你必须自己拥有 SELACO。** 仓库和 APK 都不包含游戏数据、地图、音效、贴图或 `Selaco.ipk3`。
 
-## 0.4.0 更新了什么
+## 0.4.1 更新了什么
 
+- **修复作者确认框一闪而过**：以前点“泽以 · BILIBILI”那一行，弹窗会在同一次抬手时立刻关掉；现在改成抬手才打开，弹窗会一直停住等你点“打开”或“取消”。
+- **个人版更新改走 CDN**：检查更新先读 jsDelivr 镜像清单，读不到才回退 GitHub；APK 下载始终是 `aka.doubaocdn.com` 的 CDN 直链，不经 GitHub。
 - **模组支持，跟随上游 0.4.0**：把 `.pk3` 模组放进 `内部存储/Selaco/Mods/`，和 `Selaco.ipk3` 同级。游戏第一次发现模组时会问一次是否启用；之后可在 **Options → Mod Options** 里调整。Steam 创意工坊模组也能直接用。
 - **游戏内系统界面重做**：作者确认、更新提示、安装权限、下载进度和失败提示，全部改成与 HUD/战术地图同一套石墨玻璃 + 青蓝细线的紧凑画布面板。
 - **彻底去掉游戏里的系统白框和灰色 Toast**：状态提示变成顶部小尺寸遥测条；下载进度是细青蓝进度条和实时百分比。
@@ -39,8 +41,8 @@
 
 发布资产：
 
-- `Selaco-Android-0.4.0.apk` — 公开版
-- `Selaco-Android-0.4.0-source.zip` — 完整源码
+- `Selaco-Android-0.4.1.apk` — 公开版
+- `Selaco-Android-0.4.1-source.zip` — 完整源码
 - `SHA256SUMS.txt` — 两个文件的校验值
 
 ## 截图
@@ -149,7 +151,7 @@ HUD 控制 → 检查更新
 
 ## 安装
 
-1. 从 [Releases](../../releases/latest) 下载 `Selaco-Android-0.4.0.apk`。
+1. 从 [Releases](../../releases/latest) 下载 `Selaco-Android-0.4.1.apk`。
 2. 把自己的 `Selaco.ipk3` 放到 `内部存储/Selaco/`，文件夹必须正好叫 `Selaco`。
 3. 安装 APK 并打开。
 4. 弹出时授予 **所有文件访问权限**，否则引擎在 Android 12 以上找不到 `Selaco.ipk3`。
@@ -184,7 +186,7 @@ HUD 控制 → 检查更新
 
 ## 从源码构建
 
-每个 Release 都附带 `Selaco-Android-0.4.0-source.zip`，包含引擎源码、Android Java 层、SDL Java 胶水、Gradle 工程和平时被 git 忽略的自定义 UI 资源。
+每个 Release 都附带 `Selaco-Android-0.4.1-source.zip`，包含引擎源码、Android Java 层、SDL Java 胶水、Gradle 工程和平时被 git 忽略的自定义 UI 资源。
 
 需要：
 
@@ -229,11 +231,13 @@ update/                   公开版和个人版更新清单
 docs/                     截图、许可证和说明
 ```
 
-## 0.4.0 发布内容
+## 0.4.1 发布内容
 
 - **模组**：启动时扫描 `/sdcard/Selaco/Mods/` 里的 `.pk3`；首次启用模组的门控和 **Options → Mod Options** 与桌面版一致，支持 Steam 创意工坊文件。
 - 应用内 **更新中心**：24 小时自动检查、手动检查、下载进度、SHA-256 校验、交给系统安装器。
 - 双更新通道：公开版走 GitHub Release，个人中文版走作者镜像。
+- 修复作者确认弹窗被同一次抬手关闭的问题。
+- 个人版检查更新优先使用 CDN 镜像清单，APK 固定走 CDN 直链。
 - 合入上游 **0.3.1** 的 Android 17 / SELinux 启动修复，以及上游 **0.4.0** 的公共目录模组加载。
 - 公开版保持 **默认英文**，内置中文切换。
 - HUD 面板显示动态版本号。
@@ -300,8 +304,10 @@ The public build is **English by default**. Chinese is included as a built-in la
   <img src="docs/media/gameplay-045.jpg" alt="SELACO running on Android" width="100%">
 </p>
 
-## What's new in 0.4.0
+## What's new in 0.4.1
 
+- **Author sheet no longer flickers.** Tapping the author row opens the confirmation and it stays put; the sheet used to be dismissed by the same finger lift.
+- **Personal updater uses the CDN.** The check reads a jsDelivr manifest mirror first and only falls back to GitHub; the APK always downloads from the `aka.doubaocdn.com` CDN.
 - **Mod support, tracked from upstream 0.4.0.** Put `.pk3` mods in `Internal storage/Selaco/Mods/` next to your `Selaco.ipk3`. On the next launch the game asks once whether to enable mods; after that, mod settings live under **Options → Mod Options**. Steam Workshop files are ordinary `.pk3` files and work the same way.
 - **Interface pass: no Android system sheets in game.** Author confirmation, update prompt, install permission, transfer progress and errors are now compact canvas-drawn panels using the same graphite/cyan language as the HUD and tactical map.
 - **The white `AlertDialog` and grey `Toast` are gone.** Status messages are a small telemetry strip; update progress uses a thin cyan bar with a live percentage.
@@ -320,8 +326,8 @@ The public APK is attached to [Releases](../../releases/latest). The personal bu
 
 Release assets:
 
-- `Selaco-Android-0.4.0.apk` — public build
-- `Selaco-Android-0.4.0-source.zip` — complete source snapshot
+- `Selaco-Android-0.4.1.apk` — public build
+- `Selaco-Android-0.4.1-source.zip` — complete source snapshot
 - `SHA256SUMS.txt` — checksums for both
 
 ## Screenshots
@@ -434,7 +440,7 @@ Upstream changes are not blindly copied: the touch layer, JNI transport and HUD 
 
 ## Install
 
-1. Download `Selaco-Android-0.4.0.apk` from [Releases](../../releases/latest).
+1. Download `Selaco-Android-0.4.1.apk` from [Releases](../../releases/latest).
 2. Copy your own `Selaco.ipk3` to `Internal storage/Selaco/` (the folder must be named exactly `Selaco`).
 3. Install the APK and open it.
 4. Grant **All files access** when prompted. This is how the engine finds `Selaco.ipk3` on Android 12+.
@@ -469,7 +475,7 @@ Every button is editable: **HUD CONTROLS → Edit button layout**. Drag to move,
 
 ## Build from source
 
-The complete source snapshot is attached to every release as `Selaco-Android-0.4.0-source.zip`. It includes the engine source, Android Java layer, SDL Java glue, Gradle project and the custom UI assets that are normally git-ignored.
+The complete source snapshot is attached to every release as `Selaco-Android-0.4.1-source.zip`. It includes the engine source, Android Java layer, SDL Java glue, Gradle project and the custom UI assets that are normally git-ignored.
 
 Requirements:
 
@@ -514,11 +520,13 @@ update/                   public and personal update manifests
 docs/                     screenshots, licences and notes
 ```
 
-## Release 0.4.0
+## Release 0.4.1
 
 - **Mods:** `.pk3` files in `/sdcard/Selaco/Mods/` are detected on startup; the first-run enable-mods gate and **Options → Mod Options** then work as on desktop. Steam Workshop files are supported.
 - In-app **Update Centre** with automatic 24-hour checks, manual check, download progress, SHA-256 verification and system installer handoff.
 - Separate update channels: GitHub Release for the public build, author mirror for the personal Chinese build.
+- Fixed the author confirmation sheet closing on the tap that opened it.
+- Personal update check prefers the CDN manifest mirror and always downloads the APK from the CDN.
 - Upstream **0.3.1** startup fix for Android 17 / SELinux, plus upstream **0.4.0** public-folder mod loading.
 - Public build remains **English by default** with a built-in Chinese language switch.
 - Dynamic version string in the HUD panel.
