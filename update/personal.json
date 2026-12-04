@@ -1,7 +1,7 @@
 {
-  "versionCode": 3470,
-  "versionName": "0.3.46",
-  "apkUrl": "https://aka.doubaocdn.com/s/HWVLiLCpRb",
-  "sha256": "f4599c482d4814b183033cd5cf59c90879afbc93f67b4a059fe35391c1e9eabd",
-  "notes": "SELACO 安卓个人中文版 0.3.46\n\n• 游戏内系统界面重做：作者确认、更新提示、安装权限、下载进度和失败提示改为紧凑的青蓝玻璃画布面板。\n• 作者确认框缩小到 330dp，只保留“打开/取消”。\n• 去掉灰色系统 Toast，状态提示改成顶部遥测条；下载使用细青蓝进度条。\n• 更新中心逻辑不变：手动检查 + 每 24 小时自动检查，下载后校验 SHA-256。\n• 保留纯中文界面与作者入口。"
+  "versionCode": 3472,
+  "versionName": "0.4.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/eLEgYVuCvU",
+  "sha256": "3535a3606d5ee6cff2f1309fddafabfbc74b3e6a50ff84bdd8c3812c0d04db8f",
+  "notes": "SELACO 安卓个人中文版 0.4.0\n\n• 跟随上游 0.4.0，加入模组支持：把 .pk3 / .pk7 / .wad 放进 内部存储/Selaco/Mods/，启动时自动识别。\n• 首次检测到模组会询问是否启用，之后可在 Options → Mod Options 里开关。Steam 创意工坊模组同样可用。\n• 合入上游 0.4.0（a9998db / 07cc7cdd）和 0.3.1 的 Android 17 启动修复。\n• 保留现有的触控 HUD、陀螺仪和界面改版。\n• 纯中文界面，保留作者入口。"
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 3471,
-  "versionName": "0.3.46",
-  "apkUrl": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.3.46/Selaco-Android-0.3.46.apk",
-  "sha256": "0cd192f6b8a55f6fb3d9c1b516461b5a040e2bf7a72163c1928f71eeacf24744",
-  "notes": "SELACO Android 0.3.46\n\n• In-game interface pass: compact sci-fi panels replace Android AlertDialog, ProgressDialog and Toast.\n• Smaller author-link confirmation; cyan glass, hairlines and telemetry-style status strip.\n• Update Centre behaviour unchanged: 24-hour auto check, manual check, SHA-256 verification.\n• Public build remains English by default with a built-in Chinese switch."
+  "versionCode": 3473,
+  "versionName": "0.4.0",
+  "apkUrl": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.0/Selaco-Android-0.4.0.apk",
+  "sha256": "d5e318eb4ffcb3eacc3fd27d9546d10357215414883fe68063098cb06d7bf934",
+  "notes": "SELACO Android 0.4.0\n\n• Mod support: .pk3, .pk7 and .wad files in /sdcard/Selaco/Mods/ are detected on startup and loaded when mods are enabled.\n• First-run mod enable prompt and Options → Mod Options work as on desktop; Steam Workshop files work the same way.\n• Merged upstream 0.4.0 (a9998db / 07cc7cdd) and the 0.3.1 Android 17 startup fix.\n• Keeps the existing Android touch HUD, sensors and UI pass.\n• Public build remains English by default with a built-in Chinese switch."
 }
