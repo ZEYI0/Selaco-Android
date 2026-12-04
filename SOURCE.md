@@ -2,7 +2,7 @@
 
 The repository's **Releases** page carries a complete source snapshot:
 
-`Selaco-Android-0.4.1-source.zip`
+`Selaco-Android-0.4.2-source.zip`
 
 It contains:
 

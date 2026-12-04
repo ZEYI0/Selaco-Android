@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.2 — Stale Mirror Fix
+
+### Fixed
+
+- **Update checks could miss a release.** The personal channel returned as soon as the CDN mirror answered. jsDelivr keeps a branch manifest cached for hours, so right after a release the mirror still served the previous `versionCode`, and the check reported “up to date” even though a newer build existed. Both the mirror and `raw.githubusercontent.com` are now read and the higher build wins; transport errors on one source still leave the other usable.
+
+### Changed
+
+- `versionName 0.4.2`; personal `versionCode 3476`, public `versionCode 3477`.
+- Bundles the 0.4.1 confirmation-sheet fix and the CDN-first personal channel.
+
 ## 0.4.1 — Confirmation Sheet Fix
 
 ### Fixed
