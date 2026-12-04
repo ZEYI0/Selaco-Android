@@ -1,7 +1,7 @@
 {
-  "versionCode": 3475,
-  "versionName": "0.4.1",
-  "apkUrl": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.1/Selaco-Android-0.4.1.apk",
-  "sha256": "addd6b1746566843a11105b096f4faf27ea0eb0daf0bf6910e62404e8a65795f",
-  "notes": "SELACO Android 0.4.1\n\n• Fix: the author confirmation sheet no longer closes on the tap that opens it.\n• Personal build: update check reads a CDN mirror first, GitHub only as fallback.\n• Mod support from 0.4.0 is unchanged: .pk3 / .pk7 / .wad in /sdcard/Selaco/Mods/.\n• Public build remains English by default with a built-in Chinese switch."
+  "versionCode": 3477,
+  "versionName": "0.4.2",
+  "apkUrl": "https://github.com/ZEYI0/Selaco-Android/releases/download/v0.4.2/Selaco-Android-0.4.2.apk",
+  "sha256": "4cdd677ef491f1bf36201910e49fad08a705ae1233ad06d52f66e4feae94c365",
+  "notes": "SELACO Android 0.4.2\n\n• Fix: a stale CDN mirror could hide a release — both manifests are read and the higher build wins.\n• Fix: the author confirmation sheet no longer closes on the tap that opens it.\n• Personal build: manifest from a CDN mirror with GitHub as second source; APK always from the CDN.\n• Mod support from 0.4.0 is unchanged: .pk3 / .pk7 / .wad in /sdcard/Selaco/Mods/.\n• Public build remains English by default with a built-in Chinese switch."
 }
