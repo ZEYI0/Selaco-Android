@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.4.0 — Mod Support
+
+### Added
+
+- **Android mod loading.** Merged upstream **0.4.0** (`a9998db` / `07cc7cdd`): `.pk3`, `.pk7` and `.wad` files in `/sdcard/Selaco/Mods/` are detected alongside the app-private `Mods` folder and are loaded when mods are enabled.
+- The first-run enable-mods gate now sees public-folder mods, so a clean install prompts before mods are disabled by the Chapter 2 gate.
+- Steam Workshop `.pk3` files work without conversion; put them in the same public `Mods/` folder.
+
+### Changed
+
+- `versionName 0.4.0`; personal `versionCode 3472`, public `versionCode 3473`.
+- GitHub README is now English by default; the complete Chinese notes are inside a collapsed **中文说明** section, visible only after clicking.
+- In-game changelog now starts at 0.4.0.
+- Bundled Chinese font/translation and Waypoint GPS mods still load independently from `Mods/Bundled`; user mods in the public folder can override them.
+
+### Fixed
+
+- Upstream Android 17 startup fix remains carried (`0.3.1`).
+- No regression to the 0.3.46 canvas-drawn system sheets, update flow or touch controls.
+
 ## 0.3.46 — Interface Pass
 
 ### Changed

@@ -2,11 +2,11 @@
 
 The repository's **Releases** page carries a complete source snapshot:
 
-`Selaco-Android-0.3.46-source.zip`
+`Selaco-Android-0.4.0-source.zip`
 
 It contains:
 
-- the GZDoom / GZSelaco engine source used by this port, including the upstream 0.3.1 startup fix;
+- the GZDoom / GZSelaco engine source used by this port, including the upstream **0.4.0** Android public-mod loading change and the 0.3.1 startup fix;
 - the Android Java layer (`TouchOverlay`, `ControlLayout`, `GyroAim`, `SelacoActivity`, icon manager, localisation, the canvas-drawn system sheets and the update centre);
 - the SDL Java glue (`android/app/src/main/java-sdl`) that is normally excluded by `.gitignore`;
 - Gradle project files and dependency build scripts;
